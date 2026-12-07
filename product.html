@@ -1,1 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- PASTE YOUR GTM SNIPPET HERE -->
+  <meta charset="UTF-8">
+  <title>Wireless Headphones - TechGear Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 20px; }
+    .btn { display: inline-block; padding: 12px 20px; background: #0f9d58; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <a href="index.html">&larr; Back to Store</a>
+  <h1>Wireless Noise-Canceling Headphones</h1>
+  <p><strong>SKU:</strong> SKU-101 | <strong>Price:</strong> ₹4,999</p>
+  <p>30-hour battery life, Bluetooth 5.3, active noise cancellation.</p>
+
+  <button id="add-to-cart-btn" class="btn" onclick="addToCart()">Add to Cart</button>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'view_item',
+      ecommerce: {
+        currency: 'INR',
+        value: 4999,
+        items: [{ item_id: 'SKU-101', item_name: 'Wireless Headphones', price: 4999, quantity: 1 }]
+      }
+    });
+
+    function addToCart() {
+      window.dataLayer.push({
+        event: 'add_to_cart',
+        ecommerce: {
+          currency: 'INR',
+          value: 4999,
+          items: [{ item_id: 'SKU-101', item_name: 'Wireless Headphones', price: 4999, quantity: 1 }]
+        }
+      });
+      setTimeout(function() { window.location.href = 'cart.html'; }, 300);
+    }
+  </script>
+</body>
+</html>
 
