@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NOVA — a demo storefront for practicing Google Tag Manager and GA4 ecommerce tracking.">
+  <meta name="theme-color" content="#f7f7f3">
+  <title>NOVA — Everyday essentials, thoughtfully chosen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Replace GTM-XXXXXXX with your Google Tag Manager container ID on all four pages. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');
+  </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <div class="announcement-bar">A little something for your everyday <span>—</span> free shipping on orders over ₹3,000</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="NOVA home">NOVA<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="product.html">Shop all</a>
+        <a href="product.html?category=Tech">Tech</a>
+        <a href="product.html?category=Home">Home</a>
+      </nav>
+      <div class="header-actions">
+        <a class="text-link" href="product.html">Explore</a>
+        <a class="cart-link" href="cart.html" aria-label="Shopping cart">Cart <span class="cart-count" data-cart-count>0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">THE EVERYDAY EDIT · 2026</p>
+          <h1>Good things.<br><em>Better everyday.</em></h1>
+          <p class="hero-description">Useful objects, considered design, and small upgrades that make daily life feel a little more special.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="product.html">Shop the collection <span aria-hidden="true">↗</span></a>
+            <a class="underlined-link" href="#featured">Discover the edit</a>
+          </div>
+          <div class="hero-note"><span class="avatar-stack" aria-hidden="true"><i>✦</i><i>◒</i><i>✳</i></span><span>Thoughtful picks for your everyday rituals</span></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract product still life illustration" role="img">
+          <div class="hero-art-orbit orbit-one"></div>
+          <div class="hero-art-orbit orbit-two"></div>
+          <div class="hero-product hero-product-one"><span>◉</span><small>sound, simplified</small></div>
+          <div class="hero-product hero-product-two"><span>◐</span><small>made to move</small></div>
+          <div class="hero-sticker">THE<br>GOOD<br>STUFF <b>✳</b></div>
+          <div class="hero-art-caption"><span>01 / 04</span><span>THE NOVA COLLECTION</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefit-strip">
+      <div class="container benefit-grid">
+        <div><span class="benefit-icon">✳</span><span>Curated essentials</span></div>
+        <div><span class="benefit-icon">↗</span><span>Easy, secure checkout</span></div>
+        <div><span class="benefit-icon">♡</span><span>Made for everyday</span></div>
+      </div>
+    </section>
+
+    <section class="section container" id="featured">
+      <div class="section-heading">
+        <div><p class="eyebrow">A GOOD PLACE TO START</p><h2>The current favourites</h2></div>
+        <a class="underlined-link" href="product.html">View all products <span>↗</span></a>
+      </div>
+      <div class="product-grid product-grid-featured" id="featured-products" aria-live="polite"></div>
+    </section>
+
+    <section class="editorial-section container">
+      <div class="editorial-art"><div class="editorial-circle">N<span>✳</span></div><p>LESS, BUT<br>BETTER.</p></div>
+      <div class="editorial-copy"><p class="eyebrow">THE NOVA POINT OF VIEW</p><h2>Useful by nature.<br><em>Loved by design.</em></h2><p>We believe the best everyday objects earn their place. Explore a considered mix of tech, home, and lifestyle essentials designed to be used, enjoyed, and kept close.</p><a class="button button-outline" href="product.html">Find your everyday favourite <span>↗</span></a></div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-inner">
+        <div><p class="eyebrow">A NOTE FROM NOVA</p><h2>Good things in your inbox.</h2><p>New finds, useful ideas, and a little inspiration. No noise.</p></div>
+        <form class="newsletter-form" id="newsletter-form">
+          <label class="sr-only" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" name="email" type="email" placeholder="Your email address" required>
+          <button class="button button-dark" type="submit">Sign me up <span>↗</span></button>
+          <p class="form-note" id="newsletter-message">Demo form only — no email will be sent.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="wordmark" href="index.html">NOVA<span>.</span></a><p>Everyday essentials, thoughtfully chosen.</p><div class="footer-links"><a href="product.html">Shop</a><a href="cart.html">Your cart</a><a href="#featured">Discover</a></div></div>
+    <div class="container footer-bottom"><span>© 2026 NOVA Demo Store</span><span>Built for GA4 & Google Tag Manager practice</span></div>
+  </footer>
+</body>
+</html>
