@@ -1,52 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <!-- PASTE YOUR GTM SNIPPET HERE -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WVBCL9BH"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-  
-  <meta charset="UTF-8">
-  <title>Wireless Headphones - TechGear Demo</title>
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 20px; }
-    .btn { display: inline-block; padding: 12px 20px; background: #0f9d58; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
-  </style>
-</head>
-<body>
-  <a href="index.html">&larr; Back to Store</a>
-  <h1>Wireless Noise-Canceling Headphones</h1>
-  <p><strong>SKU:</strong> SKU-101 | <strong>Price:</strong> ₹4,999</p>
-  <p>30-hour battery life, Bluetooth 5.3, active noise cancellation.</p>
-
-  <button id="add-to-cart-btn" class="btn" onclick="addToCart()">Add to Cart</button>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the NOVA collection of everyday essentials.">
+  <meta name="theme-color" content="#f7f7f3">
+  <title>Shop all — NOVA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Replace GTM-XXXXXXX with your Google Tag Manager container ID on all four pages. -->
   <script>
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: 'view_item',
-      ecommerce: {
-        currency: 'INR',
-        value: 4999,
-        items: [{ item_id: 'SKU-101', item_name: 'Wireless Headphones', price: 4999, quantity: 1 }]
-      }
-    });
-
-    function addToCart() {
-      window.dataLayer.push({
-        event: 'add_to_cart',
-        ecommerce: {
-          currency: 'INR',
-          value: 4999,
-          items: [{ item_id: 'SKU-101', item_name: 'Wireless Headphones', price: 4999, quantity: 1 }]
-        }
-      });
-      setTimeout(function() { window.location.href = 'cart.html'; }, 300);
-    }
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');
   </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <div class="announcement-bar">A little something for your everyday <span>—</span> free shipping on orders over ₹3,000</div>
+  <header class="site-header"><div class="container header-inner"><a class="wordmark" href="index.html" aria-label="NOVA home">NOVA<span>.</span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="product.html">Shop all</a><a href="product.html?category=Tech">Tech</a><a href="product.html?category=Home">Home</a></nav><div class="header-actions"><a class="text-link" href="product.html">Explore</a><a class="cart-link" href="cart.html" aria-label="Shopping cart">Cart <span class="cart-count" data-cart-count>0</span></a></div></div></header>
+
+  <main class="container page-main">
+    <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span id="breadcrumb-current">Shop all</span></div>
+    <section id="product-listing-view">
+      <div class="page-heading"><div><p class="eyebrow">THE NOVA COLLECTION</p><h1>Find your <em>favourite.</em></h1><p>Considered pieces for work, rest, and everything in between.</p></div><div class="result-count" id="result-count">8 products</div></div>
+      <div class="shop-toolbar">
+        <div class="filter-group"><label for="category-filter">Category</label><select id="category-filter"><option value="All">All products</option><option value="Tech">Tech</option><option value="Home">Home</option><option value="Lifestyle">Lifestyle</option></select></div>
+        <form class="search-form" id="product-search-form" role="search"><label class="sr-only" for="product-search">Search products</label><input id="product-search" type="search" placeholder="Search the collection"><button type="submit" aria-label="Search">⌕</button></form>
+        <div class="filter-group sort-group"><label for="sort-products">Sort by</label><select id="sort-products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A to Z</option></select></div>
+      </div>
+      <div class="product-grid" id="all-products" aria-live="polite"></div>
+      <div class="empty-results hidden" id="no-results"><span>⌕</span><h2>No matches just yet.</h2><p>Try another search or clear your filters.</p><button class="button button-outline" id="clear-filters" type="button">Clear filters</button></div>
+    </section>
+
+    <section id="product-detail-view" class="product-detail-view hidden"></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="wordmark" href="index.html">NOVA<span>.</span></a><p>Everyday essentials, thoughtfully chosen.</p><div class="footer-links"><a href="product.html">Shop</a><a href="cart.html">Your cart</a><a href="index.html#featured">Discover</a></div></div><div class="container footer-bottom"><span>© 2026 NOVA Demo Store</span><span>Built for GA4 & Google Tag Manager practice</span></div></footer>
 </body>
 </html>
-

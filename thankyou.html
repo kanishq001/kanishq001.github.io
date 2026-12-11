@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Your NOVA demo order confirmation.">
+  <meta name="theme-color" content="#f7f7f3">
+  <title>Order confirmed — NOVA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Replace GTM-XXXXXXX with your Google Tag Manager container ID on all four pages. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');
+  </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <div class="announcement-bar">A little something for your everyday <span>—</span> free shipping on orders over ₹3,000</div>
+  <header class="site-header"><div class="container header-inner"><a class="wordmark" href="index.html" aria-label="NOVA home">NOVA<span>.</span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="product.html">Shop all</a><a href="product.html?category=Tech">Tech</a><a href="product.html?category=Home">Home</a></nav><div class="header-actions"><a class="text-link" href="product.html">Explore</a><a class="cart-link" href="cart.html" aria-label="Shopping cart">Cart <span class="cart-count" data-cart-count>0</span></a></div></div></header>
+
+  <main class="container page-main thankyou-page">
+    <section class="confirmation-card" id="confirmation-content">
+      <div class="confirmation-mark">✓</div>
+      <p class="eyebrow">THAT'S A WRAP</p>
+      <h1>Thank you.<br><em>You're all set.</em></h1>
+      <p class="confirmation-intro">Your demo order has been placed. This is a practice confirmation—nothing will be shipped and no payment has been collected.</p>
+      <div class="order-reference"><span>ORDER REFERENCE</span><strong id="order-reference">NOVA-DEMO</strong></div>
+      <div class="confirmation-items" id="confirmation-items"></div>
+      <div class="confirmation-total"><span>Demo order total</span><strong id="confirmation-total">₹0</strong></div>
+      <a class="button button-dark" href="product.html">Back to the collection <span>↗</span></a>
+      <p class="confirmation-footnote" id="purchase-event-status">Your order summary is stored in this browser session for the demo.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="wordmark" href="index.html">NOVA<span>.</span></a><p>Everyday essentials, thoughtfully chosen.</p><div class="footer-links"><a href="product.html">Shop</a><a href="cart.html">Your cart</a><a href="index.html#featured">Discover</a></div></div><div class="container footer-bottom"><span>© 2026 NOVA Demo Store</span><span>Built for GA4 & Google Tag Manager practice</span></div></footer>
+</body>
+</html>
