@@ -29,7 +29,7 @@ img { max-width: 100%; }
 .wordmark { font-size: 29px; line-height: 1; letter-spacing: -.09em; font-weight: 800; }
 .wordmark span { color: var(--green); }
 .main-nav { display: flex; align-items: center; gap: 35px; margin-left: 70px; }
-.main-nav a, .text-link, .cart-link { position: relative; color: #656b62; font-size: 18px; font-weight: 600; transition: color .2s ease; }
+.main-nav a, .text-link, .cart-link { position: relative; color: #656b62; font-size: 24px; font-weight: 600; transition: color .2s ease; }
 .main-nav a:hover, .main-nav a.active, .text-link:hover, .cart-link:hover { color: var(--ink); }
 .main-nav a.active::after { position: absolute; right: 0; bottom: -10px; left: 0; height: 2px; background: var(--green); content: ''; }
 .header-actions { display: flex; align-items: center; gap: 25px; }
