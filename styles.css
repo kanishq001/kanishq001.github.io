@@ -225,7 +225,7 @@ h1 em, h2 em { color: var(--green); font-family: var(--serif); font-weight: 400;
   .header-inner { min-height: 65px; gap: 12px; }
   .wordmark { font-size: 25px; }
   .main-nav { gap: 14px; }
-  .main-nav a { font-size: 10px; }
+  .main-nav a { font-size: 12px; }
   .main-nav a:nth-child(n+3), .header-actions .text-link { display: none; }
   .header-actions { gap: 0; }
   .cart-link { font-size: 10px; }
